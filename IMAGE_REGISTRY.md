@@ -79,4 +79,7 @@ For EVERY new blog article:
 | `coyyn-com-business` | `coyyn-business-hero.webp` | Coyyn.com Business Guide to Digital Finance & New Economy |
 | `coyyn-com-business` | `coyyn-digital-finance.webp` | Digital Finance & Fintech Capital Analytics Dashboard |
 | `coyyn-com-business` | `coyyn-business-operations.webp` | Collaborative Business Strategy & Operations Management |
+| `Opening-a-New-Branch-in-Saudi-Arabia-Get-These-HR-Processes-Ready-First` | `saudi-branch-opening-hr-hero.webp` | Riyadh Saudi Arabia Commercial Business District & Expansion Hero |
+| `Opening-a-New-Branch-in-Saudi-Arabia-Get-These-HR-Processes-Ready-First` | `saudi-multi-branch-scheduling-team.webp` | Branch Supervisor & New Employee Reviewing Onboarding Schedule |
+| `Opening-a-New-Branch-in-Saudi-Arabia-Get-These-HR-Processes-Ready-First` | `saudi-hr-software-workflow-review.webp` | HR & Finance Multi-Branch Labor Cost Reporting Review |
 
