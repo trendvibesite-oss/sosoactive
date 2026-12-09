@@ -82,4 +82,5 @@ For EVERY new blog article:
 | `Opening-a-New-Branch-in-Saudi-Arabia-Get-These-HR-Processes-Ready-First` | `saudi-branch-opening-hr-hero.webp` | Riyadh Saudi Arabia Commercial Business District & Expansion Hero |
 | `Opening-a-New-Branch-in-Saudi-Arabia-Get-These-HR-Processes-Ready-First` | `saudi-multi-branch-scheduling-team.webp` | Branch Supervisor & New Employee Reviewing Onboarding Schedule |
 | `Opening-a-New-Branch-in-Saudi-Arabia-Get-These-HR-Processes-Ready-First` | `saudi-hr-software-workflow-review.webp` | HR & Finance Multi-Branch Labor Cost Reporting Review |
+| `hr-outsourcing-services-global-team-management` | `hr-outsourcing-global-team-hero.webp` | Global Remote Team Colleagues Collaborating in Office (Embedded Doc Image) |
 
